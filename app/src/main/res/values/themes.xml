@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema del sistema (antes de que Compose pinte): fondo carbón y barras transparentes. -->
+    <style name="Theme.Remedy" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/remedy_carbon</item>
+        <item name="android:colorBackground">@color/remedy_carbon</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
